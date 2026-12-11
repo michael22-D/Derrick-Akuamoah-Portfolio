@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Page metadata and shared site stylesheet. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="View an abstract mixed-media painting by Derrick Akuamoah and enquire about availability." />
+    <title>Artwork Detail | Derrick Akuamoah</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="portfolio-detail">
+    <!-- Shared brand header and primary navigation. -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="Derrick Akuamoah home page">
+          <span class="brand-name">Derrick Akuamoah</span>
+          <span class="brand-subtitle">ABSTRACT MIXED-MEDIA ARTIST</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="portfolio.html" class="nav-link active">Portfolio</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="cv.html" class="nav-link">CV</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="mailto:d.akuamoah2018@gmail.com" class="nav-email" aria-label="Email Derrick Akuamoah">✉</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <!-- JavaScript uses the URL's artwork ID to insert its details and related works. -->
+      <section class="page-section artwork-section">
+        <div class="container">
+          <div id="artworkContent" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared footer provides secondary page links and artist details. -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-name">Derrick Akuamoah</p>
+          <p class="footer-subtitle">ABSTRACT MIXED-MEDIA ARTIST</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="about.html">About</a>
+          <a href="cv.html">CV</a>
+          <a href="contact.html">Contact</a> 
+          <a href="mailto:d.akuamoah2018@gmail.com">Email</a>
+        </div>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="Facebook">◌</a>
+          <a href="#" aria-label="Mail">✉</a>
+        </div>
+      </div>
+      <div class="container footer-meta">
+        <p>© 2026 Derrick Akuamoah. All rights reserved.</p>
+        <p>All artwork belongs to the artist.</p>
+      </div>
+    </footer>
+
+    <!-- Loads artwork detail rendering and shared navigation behavior. -->
+    <script src="js/main.js?v=2"></script>
+  </body>
+</html>
