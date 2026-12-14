@@ -77,18 +77,6 @@ const artworkData = [
     alt: 'Abstract painting in yellow, turquoise, and deep blue with gestural linework'
   },
   {
-    id: 'artwork-06',
-    title: 'Untitled Study 06',
-    image: 'img/7.jpeg',
-    description: 'Placeholder description for this sample abstract work. Update this text with the artist’s written notes when available.',
-    medium: 'Acrylic and charcoal on canvas',
-    dimensions: '110 x 100 cm',
-    year: '2023',
-    category: 'Abstract Figures',
-    availability: 'Available for enquiry',
-    alt: 'Dark, energetic abstract painting with a field of gestural marks and layered colour'
-  },
-  {
     id: 'artwork-07',
     title: 'Texture Study 07',
     image: 'img/14.jpeg',
@@ -159,18 +147,6 @@ const artworkData = [
     category: 'Texture Studies',
     availability: 'Available for enquiry',
     alt: 'Sand marked with overlapping tyre tracks and footprints'
-  },
-  {
-    id: 'artwork-13',
-    title: 'Texture Study 13',
-    image: 'img/texture img4.jpeg',
-    description: 'A study of corroded blue metal, running rust, and a strip of weathered yellow paint.',
-    medium: 'Photographic study',
-    dimensions: 'Details on enquiry',
-    year: 'Not specified',
-    category: 'Texture Studies',
-    availability: 'Available for enquiry',
-    alt: 'Blue weathered metal with rust streaks and a yellow painted lower edge'
   },
   {
     id: 'artwork-14',
